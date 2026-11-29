@@ -78,6 +78,7 @@ The step nearly everyone skips and nearly everyone needs.
 - **[AutoCrit](https://www.autocrit.com)** - Compares your manuscript against published books in your genre.
 - **[⭐ Grammarly](https://www.grammarly.com)** - Mechanical correctness. Do not let it flatten your voice.
 - **[⭐ Hemingway Editor](https://hemingwayapp.com)** - Sentence-level clarity and complexity.
+- **[Off Grid AI Pro](https://getoffgridai.co/pro/)** - Grammar, tone and rewrite suggestions as you type in any app, processed on your own computer. Paid, closed source.
 
 ## Developmental and Manuscript Analysis
 
