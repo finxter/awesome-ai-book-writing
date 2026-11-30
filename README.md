@@ -90,6 +90,7 @@ The step nearly everyone skips and nearly everyone needs.
 - **[Ideogram](https://ideogram.ai)** - Notably better at rendering legible text, useful for title treatments.
 - **[Canva](https://www.canva.com)** - Templates plus AI generation, fastest route to a serviceable cover.
 - **[Book Brush](https://bookbrush.com)** - Built specifically for author marketing images and covers.
+- **[Doodle to Art](https://doodletoart.site/)** - One illustration is free after sign-in. Sketch a cover composition in the browser and render it in a chosen style. Later images use prepaid credits.
 
 *Note: check the current terms of any image tool before using output on a commercial cover, and check your retailer's rules on AI-generated art.*
 
