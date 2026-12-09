@@ -63,6 +63,7 @@ The hardest problem in long-form AI writing. A model that forgets your protagoni
 - **[NovelCrafter](https://www.novelcrafter.com)** - Codex entries injected into context on demand, with fine control over what the model sees.
 - **[World Anvil](https://www.worldanvil.com)** - Deep worldbuilding wiki. Not AI-first, but excellent as the source of truth you feed into any model.
 - **[Campfire](https://www.campfirewriting.com)** - Modular worldbuilding with character, timeline and relationship modules.
+- **[ScribbleIt](https://scribbleit.ai)** - Nonfiction long-form workspace (books, manuals, courses, textbooks) where chapters live in a project the assistant can search and revise later, drafted from your own uploaded notes and documents with APA 7 citations.
 
 ## Outlining and Structure
 
