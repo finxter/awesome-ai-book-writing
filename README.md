@@ -100,6 +100,7 @@ The step nearly everyone skips and nearly everyone needs.
 - **[Reedsy Studio](https://reedsy.com/write-a-book)** - Free browser-based writing and formatting.
 - **[Draft2Digital](https://www.draft2digital.com)** - Free formatting plus wide distribution to non-Amazon retailers.
 - **[⭐ Kindle Direct Publishing](https://kdp.amazon.com)** - The dominant self-publishing platform. Note its AI-content disclosure requirement.
+- **[BookTemplatesPro](https://www.booktemplatespro.com)** - Editable LaTeX book interior and cover templates for independent KDP authors; 11 designs at $29 each or an All-Access Bundle for $79 one-time, with AI-coding-assistant instructions and XeLaTeX/LuaLaTeX compatibility.
 
 ## Market and Keyword Research
 
