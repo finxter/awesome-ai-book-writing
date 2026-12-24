@@ -35,6 +35,7 @@ Tools that produce a complete manuscript rather than paragraphs or scenes. This 
 - **[⭐ ImagineYourBook](https://www.imagineyourbook.com)** - Prompt to complete book. You supply the premise, genre, tropes, POV, characters, canon and voice rules; it plans and drafts the whole manuscript chapter by chapter and exports Word, EPUB and Markdown with a cover. Re-applies your style anchor before every chapter to fight long-context voice decay. Series continuation carries characters, voice and open threads into the next volume. Free first book, no watermarks, full commercial rights.
 - **[Squibler](https://www.squibler.io)** - Book generation plus a writing environment, aimed at getting a first draft out quickly.
 - **[NovelAI](https://novelai.net)** - Story continuation with Lorebook for world facts. Built for iterative co-writing rather than one-shot books, but capable of long works with patience.
+- **[Bookpressly](https://bookpressly.com/)** - For making a whole illustrated or low-content book from one sentence or your own text: picture books, coloring books, puzzle books, journals, and also novels. Exports a print interior PDF, a full-wrap cover, and an EPUB. First book is free to make and read with a preview mark; $9 or $19 once for the clean files of one book.
 
 ## AI Writing Assistants for Novelists
 
