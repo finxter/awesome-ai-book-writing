@@ -122,6 +122,7 @@ Useful as a self-check, unreliable as a verdict. False positives are common and 
 - **[GPTZero](https://gptzero.me)** - Widely used detector.
 - **[Pangram](https://www.pangram.com)** - Detector cited by authors as relatively strict.
 - **[Originality.ai](https://originality.ai)** - Detection plus plagiarism checking.
+- **[Coda One AI Detector](https://www.codaone.ai/ai-detector/)** - Highlights sentences in a draft that read as machine-written.
 - **[Amazon KDP Content Guidelines](https://kdp.amazon.com/help/topic/G200672390)** - Amazon requires you to disclose AI-generated content when publishing. Read the current policy rather than a summary of it.
 - **[U.S. Copyright Office guidance on AI](https://www.copyright.gov/ai/)** - Authoritative source on what is and is not protectable.
 
