@@ -100,7 +100,7 @@ The step nearly everyone skips and nearly everyone needs.
 - **[Reedsy Studio](https://reedsy.com/write-a-book)** - Free browser-based writing and formatting.
 - **[Draft2Digital](https://www.draft2digital.com)** - Free formatting plus wide distribution to non-Amazon retailers.
 - **[⭐ Kindle Direct Publishing](https://kdp.amazon.com)** - The dominant self-publishing platform. Note its AI-content disclosure requirement.
-
+- **[KDP Pre-Flight Inspector](https://velvetjourneys.github.io/kdp-preflight-inspector/)** - Free browser-local QA tool (MIT) for checking Amazon KDP print PDFs, 300 DPI cover/spine geometry, 50-byte UTF-8 keywords, EPUB 3 / EU EAA accessibility, and W3C TDMRep metadata before upload.
 ## Market and Keyword Research
 
 Where indie authors decide what to write before writing it.
