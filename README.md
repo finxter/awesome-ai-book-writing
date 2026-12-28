@@ -114,6 +114,7 @@ Where indie authors decide what to write before writing it.
 - **[ElevenLabs](https://elevenlabs.io)** - The current quality leader in synthetic narration.
 - **[Google Play Books Auto-narration](https://play.google.com/books/publish)** - Free auto-narrated audiobooks for eligible titles.
 - **[Findaway Voices](https://findawayvoices.com)** - Human narrators and wide audiobook distribution.
+- **[AudioSmith](https://actnow.dev/audiosmith)** - For narrating your own EPUB or manuscript into an M4B audiobook on a Mac. Free and open source; Apple silicon only.
 
 ## AI Detection and Disclosure
 
