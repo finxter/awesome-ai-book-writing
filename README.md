@@ -75,6 +75,7 @@ The hardest problem in long-form AI writing. A model that forgets your protagoni
 The step nearly everyone skips and nearly everyone needs.
 
 - **[ProWritingAid](https://prowritingaid.com)** - Deep style, pacing, repetition and readability reports. Strong for fiction specifically.
+- **[TryAIHumanizer](https://tryaihumanizer.com/)** - Compare a sentence-level rewrite against the original draft in a side-by-side diff when revising for clarity.
 - **[AutoCrit](https://www.autocrit.com)** - Compares your manuscript against published books in your genre.
 - **[⭐ Grammarly](https://www.grammarly.com)** - Mechanical correctness. Do not let it flatten your voice.
 - **[⭐ Hemingway Editor](https://hemingwayapp.com)** - Sentence-level clarity and complexity.
