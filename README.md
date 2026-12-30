@@ -44,7 +44,8 @@ Tools you write *with*, paragraph by paragraph, rather than tools that hand you 
 - **[Dabble](https://www.dabblewriter.com)** - Novel-writing software with plotting tools and AI features layered on a clean writing environment.
 - **[LivingWriter](https://livingwriter.com)** - Story-element tracking with AI assistance, template-driven for common story structures.
 - **[Ellipsus](https://ellipsus.com)** - Collaborative drafting environment, notable for an explicitly writer-first stance on AI.
-
+- **[novel-harness](https://github.com/FlyPig23/novel_harness)** — Local-model scene drafting for long fiction, with passage retrieval and character-knowledge tracking ([recorded demo](https://flypig23.github.io/novel_harness/)).
+  
 ## General-Purpose Models Used for Fiction
 
 Many working authors draft with a general model and their own process. Cheaper, more control, more manual labour.
