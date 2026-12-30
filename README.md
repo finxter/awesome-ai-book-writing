@@ -99,6 +99,7 @@ The step nearly everyone skips and nearly everyone needs.
 - **[Vellum](https://vellum.pub)** - The industry favourite for beautiful ebook and print formatting. Mac only.
 - **[Reedsy Studio](https://reedsy.com/write-a-book)** - Free browser-based writing and formatting.
 - **[Draft2Digital](https://www.draft2digital.com)** - Free formatting plus wide distribution to non-Amazon retailers.
+- **[Build Book](https://buildbook.press)** - Creating and exporting print-ready Amazon KDP colouring, puzzle, activity and picture books.
 - **[⭐ Kindle Direct Publishing](https://kdp.amazon.com)** - The dominant self-publishing platform. Note its AI-content disclosure requirement.
 
 ## Market and Keyword Research
