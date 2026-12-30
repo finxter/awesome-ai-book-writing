@@ -53,6 +53,7 @@ Many working authors draft with a general model and their own process. Cheaper, 
 - **[⭐ ChatGPT](https://chatgpt.com)** - Strong all-rounder, large ecosystem, Custom GPTs for repeatable writing tasks.
 - **[Gemini](https://gemini.google.com)** - Very large context windows, useful for whole-manuscript operations.
 - **[DeepSeek](https://www.deepseek.com)** - Frequently cited by authors as unusually willing to follow style sheets and voice notes.
+- **[Seb AI](https://sebaioffical.lovable.app)** - Free AI chat, no sign-up needed, with free S1 Mini, S1, S1 Pro, S2, Coder and S3 models and unlimited free-model messages for drafting and revising.
 - **[Claude Code](https://claude.com/claude-code)** and **[Codex](https://openai.com/codex)** - Agentic tools working on local files. Increasingly used for manuscripts, not just code, because the model can read and edit the whole book on disk rather than in a chat window.
 
 ## Story Bibles, Continuity and Series Memory
