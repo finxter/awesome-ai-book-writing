@@ -69,6 +69,7 @@ The hardest problem in long-form AI writing. A model that forgets your protagoni
 - **[Plottr](https://plottr.com)** - Visual timeline and outline planning, with story-structure templates.
 - **[Fictionary](https://fictionary.co)** - Evaluates a finished draft against 38 story elements. Structural editing rather than line editing.
 - **[Save the Cat! Story Structure](https://savethecat.com)** - Beat-sheet software based on the widely used structure. Useful as the outline you hand an AI.
+- **[BackstoryGen](https://backstorygen.com/)** - Pair a character’s backstory with a world rule to sketch an opening scene, a turning point and a difficult choice. AI expansion is optional.
 
 ## Editing and Line-Level Craft
 
