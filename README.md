@@ -44,6 +44,7 @@ Tools you write *with*, paragraph by paragraph, rather than tools that hand you 
 - **[Dabble](https://www.dabblewriter.com)** - Novel-writing software with plotting tools and AI features layered on a clean writing environment.
 - **[LivingWriter](https://livingwriter.com)** - Story-element tracking with AI assistance, template-driven for common story structures.
 - **[Ellipsus](https://ellipsus.com)** - Collaborative drafting environment, notable for an explicitly writer-first stance on AI.
+- **[Maliang Writer](https://maliangwriter.com/en/)** - Author-led long-form novel workspace (rolling out internationally as Novelfellow) with chapter-level continuity archives, three-level outlines, built-in multi-model drafting, and inline keep-or-revert editing.
 
 ## General-Purpose Models Used for Fiction
 
